@@ -17,7 +17,6 @@ Repositori tugas jurnal ilmiah Mata Kuliah **Fisika Terapan (VW231902)**, Progra
 ```text
 dinamika-rotasi-palang-parkir/
 ├── jurnal/
-│   ├── Jurnal_Dinamika_Rotasi_Palang_Parkir_ITS.docx   # Naskah jurnal Microsoft Word (.docx)
 │   └── Jurnal_Dinamika_Rotasi_Palang_Parkir_ITS.pdf    # Versi PDF hasil ekspor langsung Word
 ├── matlab/
 │   └── simulasi_palang_parkir.m                        # Skrip padanan MATLAB (ode45, rambatan ralat, grafik)
