@@ -43,7 +43,7 @@ pip install numpy scipy matplotlib
 python python/simulasi_palang_parkir.py
 ```
 
-Skrip akan mencetak hasil perhitungan (properti massa dasar, Tabel II-VI, cek ODE RK45 dan neraca energi, batas waktu kritis $T_{\mathrm{kritis}}$, sensitivitas gesekan Coulomb, serta rambatan ralat pengukuran dasar) dan menyimpan 4 grafik monokrom di folder `figures/`.
+Script akan membuat hasil perhitungan (properti massa dasar, Tabel II-VI, cek ODE RK45 dan neraca energi, batas waktu kritis $T_{\mathrm{kritis}}$, sensitivitas gesekan Coulomb, serta rambatan ralat pengukuran dasar) dan menyimpan 4 grafik monokrom di folder `figures/`.
 
 ### 2. MATLAB
 Buka folder `matlab/` di MATLAB (R2016b atau lebih baru), lalu jalankan di Command Window:
@@ -52,7 +52,7 @@ Buka folder `matlab/` di MATLAB (R2016b atau lebih baru), lalu jalankan di Comma
 simulasi_palang_parkir
 ```
 
-Skrip akan menjalankan formulasi dan parameter yang sama memakai `ode45`, mencetak Tabel II-VI, dan menyimpan grafik monokrom di direktori kerja.
+Script akan menjalankan formulasi dan parameter yang sama menggunakan `ode45`, lalu mencetak Tabel II-VI, dan menyimpan grafik monokrom di direktori kerja.
 
 ---
 
